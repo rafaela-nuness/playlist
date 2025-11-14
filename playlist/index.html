@@ -1,0 +1,115 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flow Music</title>
+   <link rel="stylesheet" href="./style3.css">
+
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo-nav">
+        <img src="img/ChatGPT Image 12 de nov. de 2025, 14_51_58.png" alt="Logo Flow Music" class="logo-img">
+        <div class="logo-text">Flow Music</div>
+    </div>
+
+</nav>
+
+
+
+
+
+    <section class="hero" id="heroSection">
+        <h1 class="hero-title">ONDE A<br>MÚSICA<br>GANHA VIDA</h1>
+        <p class="hero-subtitle">Streaming de música no Flow Music</p>
+        <button class="hero-cta" id="startBtn">Cadastre-se de graça</button>
+    </section>
+
+
+
+
+
+    <section class="app-section" id="appSection">
+        <div class="container">
+            <div class="card">
+                <h2><span class="icon"></span>Adicionar Música</h2>
+
+
+                <div class="input-group">
+                    <label for="musicName">Nome da Música</label>
+                    <input type="text" id="musicName" placeholder="Digite o nome da música...">
+                </div>
+
+
+
+                <div class="input-group">
+                    <label for="artistName">Artista</label>
+                    <input type="text" id="artistName" placeholder="Digite o nome do artista...">
+                </div>
+
+
+
+
+
+                <div class="btn-group">
+                    <button class="btn-primary" id="addBtn"><span> Adicionar</span></button>
+                    <button class="btn-danger" id="removeBtn"><span> Remover Última</span></button>
+                </div>
+            </div>
+
+
+
+
+
+
+
+            <div class="card">
+                <h2><span class="icon"></span>Ações da Playlist</h2>
+                <div class="btn-group">
+                    <button class="btn-secondary" id="countBtn"><span> Contar Músicas</span></button>
+                    <button class="btn-secondary" id="showNamesBtn"><span> Listar Nomes</span></button>
+                </div>
+                <div id="infoDisplay"></div>
+            </div>
+
+
+
+
+
+
+
+            <div class="card">
+                <h2><span class="icon"></span>Filtrar por Artista</h2>
+                <div class="input-group">
+                    <label for="filterArtist">Nome do Artista</label>
+                    <input type="text" id="filterArtist" placeholder="Digite o artista para filtrar...">
+                </div>
+
+                <p id="totalCountFilter"></p>
+
+
+
+
+                <button class="btn-primary" id="filterBtn"><span> Filtrar</span></button>
+                <div id="filterDisplay"></div>
+            </div>
+
+
+
+
+            <div class="card">
+                <h2><span class="icon"></span>Playlist Completa<span class="music-count" id="totalCountPlaylist">0 músicas</span></h2>
+                <div id="musicList"></div>
+
+                <script src="./playlist.js"></script>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
